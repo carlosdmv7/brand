@@ -33,7 +33,7 @@ from brand.tokens import (
 
 Tone = Literal["neutral", "good", "warn", "bad"]
 
-# Every one clears 4.5:1 on SURFACE. The palette has no red, so "bad" is the
+# Every one clears 4.5:1 on SURFACE. Red is only for losses (ADR 0002), so "bad" is the
 # darkest rust rather than a colour from outside the brand.
 _TONE_COLOR: dict[str, str] = {
     "neutral": INK,

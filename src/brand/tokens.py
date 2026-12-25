@@ -38,7 +38,7 @@ TEAL_050 = "#E4F0EC"  # tint background
 # darker muted ink. The light-on-petrol tokens exist because RUST_500 (2.7:1)
 # and TEAL_500 (2.4:1) are too dark to read on the petrol band.
 INK_MUTED_2 = "#4E636D"  # secondary text on SURFACE_2 / tints / sand
-RUST_900 = "#6E2F10"  # the only "alarm" text — the palette has no red
+RUST_900 = "#6E2F10"  # the only "alarm" text — red is only for losses (ADR 0002)
 TEAL_200 = "#7FB3A4"  # graphical, on PETROL_900 only (3.9:1)
 RUST_300 = "#DF844E"  # graphical, on PETROL_900 only (3.4:1)
 SAND_400 = "#C4BE9D"  # muted label text on PETROL_900 (5.0:1)

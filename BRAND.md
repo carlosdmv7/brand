@@ -28,7 +28,7 @@ a bug.
 | `ink-muted` | `#5C7480` | Secondary text, **on `surface` only** |
 | `ink-muted-2` | `#4E636D` | Secondary text on `surface-2`, tints and sand |
 | `rust-700` | `#A8501F` | Links, rust text, primary button fill (white label), focus ring |
-| `rust-900` | `#6E2F10` | Alarm text. The palette has no red. |
+| `rust-900` | `#6E2F10` | Alarm text. Red (`loss-700`) is only for losses. |
 | `gain-700` | `#16794A` | Gains and improvements, as signed text with an arrow. |
 | `loss-700` | `#B42318` | Losses and figures that got worse, as signed text with an arrow. |
 | `teal-700` | `#2E6B5E` | Success text, secondary button fill (white label) |
